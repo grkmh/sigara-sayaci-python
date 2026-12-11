@@ -1,0 +1,16 @@
+{
+  "ayarlar": {
+    "sinir": 6,
+    "maliyet": 6.5
+  },
+  "kayitlar": {
+    "2026-12-11": {
+      "sinir": 6,
+      "adet": 3
+    },
+    "2026-12-12": {
+      "sinir": 6,
+      "adet": 2
+    }
+  }
+}
